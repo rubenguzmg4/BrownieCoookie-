@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+
+  /* Paleta "cacao" */
+  --color-brand-50: #faf6f2;
+  --color-brand-100: #f2e8dd;
+  --color-brand-200: #e4cfb8;
+  --color-brand-300: #d2b08f;
+  --color-brand-400: #bd8c66;
+  --color-brand-500: #a8714b;
+  --color-brand-600: #8c5a3b;
+  --color-brand-700: #714831;
+  --color-brand-800: #5c3b2a;
+  --color-brand-900: #4c3225;
+  --color-brand-950: #2a1a12;
+  --color-cream: #fbf8f4;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-stone-800);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Evita el zoom automático de Safari iOS en inputs (requiere >= 16px en móvil) */
+@media (max-width: 639px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
